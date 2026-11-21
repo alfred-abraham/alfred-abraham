@@ -9,15 +9,22 @@ Boston University M.S. in Data Science graduate with experience analyzing data, 
 - Achieved the best overall performance with Random Forest, exceeding the Logistic Regression baseline while achieving over 80% for both the accuracy and the phishing F1-score.
 
 Tools Used: 
-Python (pandas, scikit-learn, matplotlib)
+- Python
+- Juypter Notebook
+- Streamlit (for app demo)
 
-## [ Customer Churn Prediction](https://github.com/alfred-abraham/customer-churn-prediction)
-- Built a machine learning pipeline for telecom customer churn prediction using Decision Tree, Random Forest, and LightGBM.
-- Compared model performance using accuracy, precision, recall, f1 score, and ROC-AUC, selecting LightGBM as the best-performing model.
-- Identified business factors driving customer churn through grouped feature importance analysis and proposed data-driven retention strategies.
 
-Tools Used:
-Python (pandas, scikit-learn, matplotlib)
+## [Student Assessment Score Prediction with XGBoost](https://github.com/alfred-abraham/end-to-end-oulad-assessment-score-project)
+
+- Built an end-to-end machine learning pipeline to predict assessment scores before deadlines using the Open University Learning Analytics Dataset (OULAD).
+- Compared five regression models across 58 configurations, keeping students in separate training, validation, and test sets and testing how assumed grade-release delays affected the value of prior scores.
+- Used XGBoost, the best performing model, to build a Flask web app that estimates assessment scores from student and course information, with optional prior assessment results
+
+Tools Used: 
+- Python
+- Juypter Notebook
+- Flask
+
 
 
 ## [Bike Sharing Analytics Project (Google Data Analytics Capstone)](https://github.com/alfred-abraham/cyclistic_bike_sharing_analysis)
@@ -36,7 +43,8 @@ Tools Used:
 - Identified key business insights, including a 24% year-over-year increase in sales and steady sales growth throughout the year.
 
 Tools Used: 
-Power BI
+- Power BI
+- DAX
 
 ## [PeopleCore Employee App](https://github.com/alfred-abraham/employee-app)
 - Built a Next.js/PostgreSQL employee system with authentication, role and ownership permissions, migrations, private document storage, deployment tooling, and authorization/failure-recovery tests.
