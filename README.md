@@ -37,14 +37,17 @@ Tools Used:
 - Excel
 
 
-## [Car Sales Analytics Dashboard ](https://github.com/alfred-abraham/car-sales-analytics-dashboard)
-- Built an interactive Power BI dashboard to monitor sales performance across multiple dimensions including time, region, vehicle body style, and color.
-- Designed KPIs and visualizations so stakeholders could quickly identify trends and compare performance.
-- Identified key business insights, including a 24% year-over-year increase in sales and steady sales growth throughout the year.
+## [Retail Sales and Performance Analysis](https://github.com/alfred-abraham/retail-sales-performance-analysis)
+- Queried, cleaned, and validated retail sales, product, and customer data using MySQL and Power Query, analyzing $29.4M in sales across 27.7K orders.
+- Developed three interactive Power BI dashboards using DAX measures, relational data modeling, slicers, and drill-down matrices to evaluate sales trends, product profitability, and customer behavior.
+- Identified key business insights related to revenue growth, high-performing products, geographic customer segments, and repeat purchasing behavior.
 
-Tools Used: 
+Tools Used:
+- SQL (MySQL)
 - Power BI
+- Power Query
 - DAX
+
 
 ## [PeopleCore Employee App](https://github.com/alfred-abraham/employee-app)
 - Built a Next.js/PostgreSQL employee system with authentication, role and ownership permissions, migrations, private document storage, deployment tooling, and authorization/failure-recovery tests.
